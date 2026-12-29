@@ -1,0 +1,190 @@
+{
+  "name": "AJ87 三模键盘 V0.3",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-29 19:46:32",
+  "updated_at": "2026-12-29 19:46:32",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "键位与输入电路验证稿，未完成整板设计",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "fe8d417e0fc13f03",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "480bf9b66a823704": {
+        "uuid": "480bf9b66a823704",
+        "title": "Board1",
+        "zIndex": 1
+      },
+      "b2dbad65712ce76f": {
+        "uuid": "b2dbad65712ce76f",
+        "title": "Board2",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "7de0e5dd0406f68a": {
+        "uuid": "7de0e5dd0406f68a",
+        "name": "Schematic1",
+        "board": "480bf9b66a823704",
+        "source": "",
+        "version": "1798547946149",
+        "updateTime": 1798547946149
+      },
+      "ad72eabd550a468b": {
+        "uuid": "ad72eabd550a468b",
+        "name": "Schematic2",
+        "board": "b2dbad65712ce76f",
+        "source": "",
+        "version": "1798545303783",
+        "updateTime": 1798545303783
+      }
+    },
+    "sheets": {
+      "1e5f250c7e670e0c": {
+        "uuid": "1e5f250c7e670e0c",
+        "title": "01 Keys A",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798545026262",
+        "updateTime": 1798545026262
+      },
+      "fceb71c2937d21e7": {
+        "uuid": "fceb71c2937d21e7",
+        "title": "02 Keys B",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798545026268",
+        "updateTime": 1798545026268
+      },
+      "7035be455a82ecbc": {
+        "uuid": "7035be455a82ecbc",
+        "title": "03 Scan",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798545099736",
+        "updateTime": 1798545099736
+      },
+      "b763543dd1765953": {
+        "uuid": "b763543dd1765953",
+        "title": "04 Hall",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798545099749",
+        "updateTime": 1798545099749
+      },
+      "69047445d70a2df3": {
+        "uuid": "69047445d70a2df3",
+        "title": "05 Front Touch",
+        "schematic_uuid": "ad72eabd550a468b",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798545303783",
+        "updateTime": 1798545303783
+      },
+      "3d66e025ed2d9ac0": {
+        "uuid": "3d66e025ed2d9ac0",
+        "title": "06 Radio MCU",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798547921162",
+        "updateTime": 1798547921162
+      },
+      "3add1848d55bd223": {
+        "uuid": "3add1848d55bd223",
+        "title": "07 UI MCU",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 6,
+        "source": "",
+        "version": "1798547937585",
+        "updateTime": 1798547937585
+      },
+      "a30338cfa3cf2011": {
+        "uuid": "a30338cfa3cf2011",
+        "title": "08 Power Gates",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 7,
+        "source": "",
+        "version": "1798547942077",
+        "updateTime": 1798547942077
+      },
+      "c01c8df59ac3214b": {
+        "uuid": "c01c8df59ac3214b",
+        "title": "09 UART Bridge",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 8,
+        "source": "",
+        "version": "1798547946149",
+        "updateTime": 1798547946149
+      }
+    },
+    "pcbs": {
+      "944bb44e82dad207": {
+        "uuid": "944bb44e82dad207",
+        "title": "PCB1",
+        "board": "480bf9b66a823704",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798548463701",
+        "updateTime": 1798548463701
+      },
+      "47fe761913af10c9": {
+        "uuid": "47fe761913af10c9",
+        "title": "PCB2",
+        "board": "b2dbad65712ce76f",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798545361506",
+        "updateTime": 1798545361506
+      }
+    },
+    "panels": {
+      "3a9375560806e413": {
+        "uuid": "3a9375560806e413",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "fe8d417e0fc13f03",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

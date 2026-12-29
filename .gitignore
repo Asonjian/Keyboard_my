@@ -1,0 +1,23 @@
+# Local editor and OS state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+*.log
+*.swp
+
+# Local credentials
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+
+# Local exports and intermediate build files
+/exports/
+/build/
+/node_modules/

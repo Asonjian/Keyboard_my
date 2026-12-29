@@ -1,0 +1,6 @@
+* text=auto
+*.md text eol=lf
+*.csv -text
+*.png binary
+# Keep the exact files written by EasyEDA Pro, including record delimiters.
+eda/** -text
