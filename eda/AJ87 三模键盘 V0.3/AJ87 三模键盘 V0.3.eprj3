@@ -36,8 +36,8 @@
         "name": "Schematic1",
         "board": "480bf9b66a823704",
         "source": "",
-        "version": "1798547946149",
-        "updateTime": 1798547946149
+        "version": "1798553642424",
+        "updateTime": 1798553642424
       },
       "ad72eabd550a468b": {
         "uuid": "ad72eabd550a468b",
@@ -85,23 +85,14 @@
         "version": "1798545099749",
         "updateTime": 1798545099749
       },
-      "69047445d70a2df3": {
-        "uuid": "69047445d70a2df3",
-        "title": "05 Front Touch",
-        "schematic_uuid": "ad72eabd550a468b",
-        "zIndex": 1,
-        "source": "",
-        "version": "1798545303783",
-        "updateTime": 1798545303783
-      },
       "3d66e025ed2d9ac0": {
         "uuid": "3d66e025ed2d9ac0",
         "title": "06 Radio MCU",
         "schematic_uuid": "7de0e5dd0406f68a",
         "zIndex": 5,
         "source": "",
-        "version": "1798547921162",
-        "updateTime": 1798547921162
+        "version": "1798550248243",
+        "updateTime": 1798550248243
       },
       "3add1848d55bd223": {
         "uuid": "3add1848d55bd223",
@@ -129,6 +120,42 @@
         "source": "",
         "version": "1798547946149",
         "updateTime": 1798547946149
+      },
+      "008a19451cfe3bbe": {
+        "uuid": "008a19451cfe3bbe",
+        "title": "10 Charger",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 9,
+        "source": "",
+        "version": "1798550250029",
+        "updateTime": 1798550250029
+      },
+      "4e8c6aee4b61d7cd": {
+        "uuid": "4e8c6aee4b61d7cd",
+        "title": "11 Core Supply",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 10,
+        "source": "",
+        "version": "1798550251777",
+        "updateTime": 1798550251777
+      },
+      "2d8e1233b928cca1": {
+        "uuid": "2d8e1233b928cca1",
+        "title": "12 Front Power",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 11,
+        "source": "",
+        "version": "1798553642424",
+        "updateTime": 1798553642424
+      },
+      "69047445d70a2df3": {
+        "uuid": "69047445d70a2df3",
+        "title": "05 Front Touch",
+        "schematic_uuid": "ad72eabd550a468b",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798545303783",
+        "updateTime": 1798545303783
       }
     },
     "pcbs": {
@@ -138,8 +165,8 @@
         "board": "480bf9b66a823704",
         "parent_uuid": "",
         "source": "",
-        "version": "1798548463701",
-        "updateTime": 1798548463701
+        "version": "1798553221597",
+        "updateTime": 1798553221597
       },
       "47fe761913af10c9": {
         "uuid": "47fe761913af10c9",
