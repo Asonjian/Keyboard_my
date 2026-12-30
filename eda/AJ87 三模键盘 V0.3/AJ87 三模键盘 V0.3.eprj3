@@ -36,16 +36,16 @@
         "name": "Schematic1",
         "board": "480bf9b66a823704",
         "source": "",
-        "version": "1798553642424",
-        "updateTime": 1798553642424
+        "version": "1798606492385",
+        "updateTime": 1798606492385
       },
       "ad72eabd550a468b": {
         "uuid": "ad72eabd550a468b",
         "name": "Schematic2",
         "board": "b2dbad65712ce76f",
         "source": "",
-        "version": "1798545303783",
-        "updateTime": 1798545303783
+        "version": "1798606635592",
+        "updateTime": 1798606635592
       }
     },
     "sheets": {
@@ -100,8 +100,8 @@
         "schematic_uuid": "7de0e5dd0406f68a",
         "zIndex": 6,
         "source": "",
-        "version": "1798547937585",
-        "updateTime": 1798547937585
+        "version": "1798554664468",
+        "updateTime": 1798554664468
       },
       "a30338cfa3cf2011": {
         "uuid": "a30338cfa3cf2011",
@@ -148,6 +148,51 @@
         "version": "1798553642424",
         "updateTime": 1798553642424
       },
+      "9b119442009176d7": {
+        "uuid": "9b119442009176d7",
+        "title": "13 TFT",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 12,
+        "source": "",
+        "version": "1798555108664",
+        "updateTime": 1798555108664
+      },
+      "928fb6edd6461984": {
+        "uuid": "928fb6edd6461984",
+        "title": "14 Key Power",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 13,
+        "source": "",
+        "version": "1798555108733",
+        "updateTime": 1798555108733
+      },
+      "c1b9be609f77b48d": {
+        "uuid": "c1b9be609f77b48d",
+        "title": "15 RGB A",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 14,
+        "source": "",
+        "version": "1798555108740",
+        "updateTime": 1798555108740
+      },
+      "1d398b90c18318d5": {
+        "uuid": "1d398b90c18318d5",
+        "title": "16 RGB B",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 15,
+        "source": "",
+        "version": "1798555108746",
+        "updateTime": 1798555108746
+      },
+      "0ab8700f896b6fed": {
+        "uuid": "0ab8700f896b6fed",
+        "title": "17 RGB C",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 16,
+        "source": "",
+        "version": "1798555109489",
+        "updateTime": 1798555109489
+      },
       "69047445d70a2df3": {
         "uuid": "69047445d70a2df3",
         "title": "05 Front Touch",
@@ -156,6 +201,24 @@
         "source": "",
         "version": "1798545303783",
         "updateTime": 1798545303783
+      },
+      "e857083d8e7ce43b": {
+        "uuid": "e857083d8e7ce43b",
+        "title": "P17",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 17,
+        "source": "",
+        "version": "1798606492385",
+        "updateTime": 1798606492385
+      },
+      "69fd6b4d1b39f190": {
+        "uuid": "69fd6b4d1b39f190",
+        "title": "06 Touch Strip",
+        "schematic_uuid": "ad72eabd550a468b",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798606635592",
+        "updateTime": 1798606635592
       }
     },
     "pcbs": {
@@ -165,8 +228,8 @@
         "board": "480bf9b66a823704",
         "parent_uuid": "",
         "source": "",
-        "version": "1798553221597",
-        "updateTime": 1798553221597
+        "version": "1798555271031",
+        "updateTime": 1798555271031
       },
       "47fe761913af10c9": {
         "uuid": "47fe761913af10c9",
