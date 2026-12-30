@@ -21,3 +21,4 @@ desktop.ini
 /exports/
 /build/
 /node_modules/
+/test-data/cli-logs/

@@ -36,8 +36,8 @@
         "name": "Schematic1",
         "board": "480bf9b66a823704",
         "source": "",
-        "version": "1798606492385",
-        "updateTime": 1798606492385
+        "version": "1798618869019",
+        "updateTime": 1798618869019
       },
       "ad72eabd550a468b": {
         "uuid": "ad72eabd550a468b",
@@ -193,15 +193,6 @@
         "version": "1798555109489",
         "updateTime": 1798555109489
       },
-      "69047445d70a2df3": {
-        "uuid": "69047445d70a2df3",
-        "title": "05 Front Touch",
-        "schematic_uuid": "ad72eabd550a468b",
-        "zIndex": 1,
-        "source": "",
-        "version": "1798545303783",
-        "updateTime": 1798545303783
-      },
       "e857083d8e7ce43b": {
         "uuid": "e857083d8e7ce43b",
         "title": "P17",
@@ -211,6 +202,15 @@
         "version": "1798606492385",
         "updateTime": 1798606492385
       },
+      "69047445d70a2df3": {
+        "uuid": "69047445d70a2df3",
+        "title": "05 Front Touch",
+        "schematic_uuid": "ad72eabd550a468b",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798545303783",
+        "updateTime": 1798545303783
+      },
       "69fd6b4d1b39f190": {
         "uuid": "69fd6b4d1b39f190",
         "title": "06 Touch Strip",
@@ -219,6 +219,15 @@
         "source": "",
         "version": "1798606635592",
         "updateTime": 1798606635592
+      },
+      "48f8ee948d4a165b": {
+        "uuid": "48f8ee948d4a165b",
+        "title": "P18",
+        "schematic_uuid": "7de0e5dd0406f68a",
+        "zIndex": 18,
+        "source": "",
+        "version": "1798618869019",
+        "updateTime": 1798618869019
       }
     },
     "pcbs": {
